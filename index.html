@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="container">
+    <header>
+      <h1>CGPA Calculator</h1>
+    </header>
+
+    <main>
+      <section class="table-section">
+        <table id="courseTable">
+          <thead>
+            <tr>
+              <th>Course Name</th>
+              <th>Credit Hours</th>
+              <th>Marks</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody">
+            <tr>
+              <td><input type="text" placeholder="Course Name"></td>
+              <td><input type="number" placeholder="Hours" min="1"></td>
+              <td>
+                <select>
+                  <option value="">Select</option>
+                  <option>A+(4.0)</option>
+                  <option>A(3.7)</option>
+                  <option>B+(3.3)</option>
+                  <option>B(3.0)</option>
+                  <option>C+(2.7)</option>
+                  <option>C(2.3)</option>
+                  <option>D(2.0)</option>
+                  <option>F(0.0)</option>
+                </select>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="controls">
+        <button id="addRow" class="btn add">➕ Add Course</button>
+        <button id="removeRow" class="btn remove">➖ Remove Course</button>
+        <button id="calculate" class="btn calculate">🧮 Calculate CGPA</button>
+        <button id="reset" class="btn reset">🔄 Reset</button>
+      </section>
+
+      <section id="result" class="hidden">
+        <h2>Your CGPA</h2>
+        <div class="hero-result">
+          <span id="finalCGPA">0.00</span>
+        </div>
+        <p>Total Credit Hours: <span id="totalCredits">0</span></p>
+        <p>Total Grade Points: <span id="totalPoints">0</span></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
